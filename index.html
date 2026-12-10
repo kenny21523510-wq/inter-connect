@@ -8,19 +8,33 @@
 body{font-family:Arial,sans-serif;margin:0;background:#0f172a;color:white;text-align:center}
 header{padding:60px 20px}
 h1{font-size:42px;margin:0}
-p{color:#cbd5e1;font-size:18px}
+header p{color:#e2e8f0;font-size:18px}
 .btn{display:inline-block;margin:10px;padding:14px 28px;background:#22c55e;color:white;text-decoration:none;border-radius:30px;font-weight:bold}
 .card{background:white;color:#111;margin:20px;padding:20px;border-radius:16px;text-align:left}
+.card p{color:#334155;font-size:17px}
+input,textarea{width:100%;padding:12px;margin:8px 0;border:1px solid #cbd5e1;border-radius:10px;font-size:16px;box-sizing:border-box}
+.send{background:#22c55e;color:white;border:none;padding:14px;border-radius:30px;font-weight:bold;width:100%;font-size:17px}
 </style>
 </head>
 <body>
 <header>
 <h1>Hi, I'm Kenny 👋</h1>
 <p>Welcome to Inter-Connect — my portfolio & hub</p>
-<a class="btn" href="https://wa.me/2340000000000">Chat on WhatsApp</a>
+<a class="btn" href="#contact">Contact Me</a>
 </header>
 <div class="card"><h2>About Me</h2><p>I build websites and connect people. This is my space.</p></div>
 <div class="card"><h2>My Work</h2><p>• Portfolio Website<br>• Inter-Connect Project<br>• More coming soon</p></div>
-<div class="card"><h2>Contact</h2><p>Email: you@email.com</p></div>
+<div class="card" id="contact"><h2>Contact Me</h2><p>Fill this form, I'll get back to you.</p>
+<form action="https://formsubmit.co/kenny21523510@gmail.com" method="POST">
+<input type="text" name="name" placeholder="Your Name" required>
+<input type="email" name="email" placeholder="Your Email" required>
+<input type="tel" name="whatsapp" placeholder="Your WhatsApp Number (optional)">
+<textarea name="message" rows="4" placeholder="Your Message" required></textarea>
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_template" value="table">
+<button class="send" type="submit">Send Message</button>
+</form>
+</div>
+<footer style="padding:20px;color:#94a3b8">© 2026 Inter-Connect by Kenny</footer>
 </body>
 </html>
