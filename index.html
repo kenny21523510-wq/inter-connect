@@ -3,38 +3,124 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kenny - Inter-Connect</title>
+<title>Inter-Connect | Schools, Churches & Donors</title>
 <style>
-body{font-family:Arial,sans-serif;margin:0;background:#0f172a;color:white;text-align:center}
-header{padding:60px 20px}
-h1{font-size:42px;margin:0}
-header p{color:#e2e8f0;font-size:18px}
-.btn{display:inline-block;margin:10px;padding:14px 28px;background:#22c55e;color:white;text-decoration:none;border-radius:30px;font-weight:bold}
-.card{background:white;color:#111;margin:20px;padding:20px;border-radius:16px;text-align:left}
-.card p{color:#334155;font-size:17px}
-input,textarea{width:100%;padding:12px;margin:8px 0;border:1px solid #cbd5e1;border-radius:10px;font-size:16px;box-sizing:border-box}
-.send{background:#22c55e;color:white;border:none;padding:14px;border-radius:30px;font-weight:bold;width:100%;font-size:17px}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f6f8fb;color:#1a1a1a;line-height:1.6}
+header{background:#0b3d91;color:#fff;padding:50px 20px;text-align:center}
+header h1{font-size:36px;margin-bottom:10px}
+header p{font-size:17px;max-width:650px;margin:0 auto 20px}
+.btn{display:inline-block;background:#ffcc00;color:#000;padding:13px 24px;border-radius:30px;text-decoration:none;font-weight:bold}
+section{padding:40px 20px;max-width:900px;margin:0 auto}
+h2{color:#0b3d91;margin-bottom:15px;font-size:26px}
+.card{background:#fff;padding:22px;border-radius:14px;margin-bottom:16px;box-shadow:0 4px 12px rgba(0,0,0,0.06)}
+.card h3{margin-bottom:8px;color:#0b3d91}
+.steps{display:grid;gap:14px}
+@media(min-width:700px){.steps{grid-template-columns:1fr 1fr 1fr}}
+.two{display:grid;gap:16px}
+@media(min-width:700px){.two{grid-template-columns:1fr 1fr}}
+form{background:#fff;padding:24px;border-radius:14px;box-shadow:0 4px 12px rgba(0,0,0,0.06)}
+label{font-weight:bold;display:block;margin-top:14px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #ccc;border-radius:8px;margin-top:5px;font-size:15px}
+button{background:#0b3d91;color:#fff;border:0;padding:14px;width:100%;border-radius:30px;font-size:16px;font-weight:bold;margin-top:18px}
+footer{background:#0b3d91;color:#fff;text-align:center;padding:25px 15px}
 </style>
 </head>
 <body>
+
 <header>
-<h1>Hi, I'm Kenny 👋</h1>
-<p>Welcome to Inter-Connect — my portfolio & hub</p>
-<a class="btn" href="#contact">Contact Me</a>
+<h1>INTER-CONNECT</h1>
+<p>Connecting local private schools and churches that have websites and official emails to donor organizations for funding and advancement.</p>
+<a class="btn" href="#join">Join Inter-Connect</a>
 </header>
-<div class="card"><h2>About Me</h2><p>I build websites and connect people. This is my space.</p></div>
-<div class="card"><h2>My Work</h2><p>• Portfolio Website<br>• Inter-Connect Project<br>• More coming soon</p></div>
-<div class="card" id="contact"><h2>Contact Me</h2><p>Fill this form, I'll get back to you.</p>
-<form action="https://formsubmit.co/kenny21523510@gmail.com" method="POST">
-<input type="text" name="name" placeholder="Your Name" required>
-<input type="email" name="email" placeholder="Your Email" required>
-<input type="tel" name="whatsapp" placeholder="Your WhatsApp Number (optional)">
-<textarea name="message" rows="4" placeholder="Your Message" required></textarea>
+
+<section>
+<h2>What We Do</h2>
+<div class="card">
+<p>Many local private schools and churches are doing real work but they are invisible to donors because they have no connection.</p><br>
+<p><b>Inter-Connect bridges that gap.</b> We find, verify and present real schools and churches to donor organizations that want to fund education, community development and advancement.</p>
+</div>
+</section>
+
+<section>
+<h2>How It Works</h2>
+<div class="steps">
+<div class="card"><h3>1. Join</h3><p>School or church fills the form below with their official website and official email.</p></div>
+<div class="card"><h3>2. Verify</h3><p>We verify that the school / church is real, has a website and an official email.</p></div>
+<div class="card"><h3>3. Connect</h3><p>We present verified schools & churches to donor organizations for funding.</p></div>
+</div>
+</section>
+
+<section>
+<div class="two">
+<div class="card">
+<h3>For Schools & Churches</h3>
+<p>✔ Get access to funding opportunities<br>
+✔ Get support for buildings, computers, books, fees<br>
+✔ Become visible to real donors<br>
+✔ Grow your impact in your community</p>
+</div>
+<div class="card">
+<h3>For Donor Organizations</h3>
+<p>✔ Find verified, real schools & churches<br>
+✔ See their website + official contact<br>
+✔ Support projects with clear needs<br>
+✔ Fund with confidence</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Who Can Join?</h2>
+<div class="card">
+<p><b>You can join if you are:</b><br>
+• A private school with a website and official email<br>
+• A church with a website and official email<br>
+• A donor organization looking to fund education & community projects</p>
+</div>
+</section>
+
+<section id="join">
+<h2>Join Inter-Connect</h2>
+<form action="https://formsubmit.co/6b54f0c3a3db37c952d79cb3bed007b1" method="POST">
+<input type="hidden" name="_subject" value="New Inter-Connect Application">
 <input type="hidden" name="_captcha" value="false">
 <input type="hidden" name="_template" value="table">
-<button class="send" type="submit">Send Message</button>
+
+<label>Your Full Name</label>
+<input type="text" name="Your Name" required>
+
+<label>I am a:</label>
+<select name="Type" required>
+<option value="">Select...</option>
+<option>Private School</option>
+<option>Church</option>
+<option>Donor Organization</option>
+<option>Other</option>
+</select>
+
+<label>School / Church / Organization Name</label>
+<input type="text" name="Organization Name" required>
+
+<label>Official Email</label>
+<input type="email" name="Official Email" required>
+
+<label>Website (if you have one)</label>
+<input type="text" name="Website" placeholder="https://...">
+
+<label>WhatsApp Number</label>
+<input type="text" name="WhatsApp">
+
+<label>What do you need / want to support?</label>
+<textarea name="Message" rows="4" placeholder="e.g. We need funding for 20 computers..." required></textarea>
+
+<button type="submit">Submit Application</button>
 </form>
-</div>
-<footer style="padding:20px;color:#94a3b8">© 2026 Inter-Connect by Kenny</footer>
+</section>
+
+<footer>
+<p><b>INTER-CONNECT</b><br>Connecting Schools, Churches & Donors for Advancement.</p>
+</footer>
+
 </body>
 </html>
